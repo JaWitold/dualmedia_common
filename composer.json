@@ -1,0 +1,19 @@
+{
+    "name": "dualmedia/common",
+    "description": "Shared interfaces and logic",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "DualMedia\\Common\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "pkly"
+        }
+    ],
+    "require": {
+        "php": ">=8.3"
+    }
+}
